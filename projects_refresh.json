@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "projectId": "healthcare-167ad",
+      "projectNumber": "822704188515",
+      "displayName": "HealthCare",
+      "name": "projects/healthcare-167ad",
+      "resources": {
+        "hostingSite": "healthcare-167ad"
+      },
+      "state": "ACTIVE",
+      "etag": "1_611d5633-85b4-4a4c-9ac3-d4287abb758d"
+    },
+    {
+      "projectId": "smartfactory-c065d",
+      "projectNumber": "1069242703283",
+      "displayName": "SmartFactory",
+      "name": "projects/smartfactory-c065d",
+      "resources": {
+        "hostingSite": "smartfactory-c065d"
+      },
+      "state": "ACTIVE",
+      "etag": "1_a0f81d28-f1c2-4aae-8c64-a7bc7b9fa89c"
+    }
+  ]
+}

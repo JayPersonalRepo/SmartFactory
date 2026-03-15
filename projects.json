@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "projectId": "healthcare-167ad",
+      "projectNumber": "822704188515",
+      "displayName": "HealthCare",
+      "name": "projects/healthcare-167ad",
+      "resources": {
+        "hostingSite": "healthcare-167ad"
+      },
+      "state": "ACTIVE",
+      "etag": "1_611d5633-85b4-4a4c-9ac3-d4287abb758d"
+    }
+  ]
+}
